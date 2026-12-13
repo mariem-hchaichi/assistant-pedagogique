@@ -1,0 +1,30 @@
+{
+  "in_scope": [
+    {"question": "Quels sont les objectifs du cours ?", "pages": [1]},
+    {"question": "Donne un exemple d'ambiguïté lexicale.", "pages": [1]},
+    {"question": "Qu'est-ce que le Byte-Pair Encoding ?", "pages": [2]},
+    {"question": "Quelle est la différence entre racinisation et lemmatisation ?", "pages": [2]},
+    {"question": "À quoi servent les stop words ?", "pages": [2]},
+    {"question": "Comment calcule-t-on l'IDF ?", "pages": [3]},
+    {"question": "Pourquoi le sac de mots ignore-t-il le sens de la phrase ?", "pages": [3]},
+    {"question": "Quelle est la formule de la similarité cosinus ?", "pages": [3, 6]},
+    {"question": "Quelle est la différence entre CBOW et Skip-gram ?", "pages": [4]},
+    {"question": "Que signifie roi moins homme plus femme ?", "pages": [4]},
+    {"question": "Comment FastText gère-t-il les mots inconnus ?", "pages": [4]},
+    {"question": "Pourquoi divise-t-on par racine de d_k dans l'attention ?", "pages": [5]},
+    {"question": "À quoi sert l'encodage de position ?", "pages": [5]},
+    {"question": "Quelle différence entre BERT et GPT ?", "pages": [5]},
+    {"question": "Qu'est-ce qu'une hallucination d'un LLM ?", "pages": [6]},
+    {"question": "Quelles sont les étapes de la phase d'indexation du RAG ?", "pages": [6]},
+    {"question": "Comment choisir la taille des chunks ?", "pages": [6]},
+    {"question": "Qu'est-ce que la métrique Hit@k ?", "pages": [6]}
+  ],
+  "out_of_scope": [
+    "Quelle est la capitale de l'Australie ?",
+    "Comment faire une pâte à crêpes ?",
+    "Qui a gagné la Coupe du monde de football 2018 ?",
+    "Quelle est la formule chimique de l'eau ?",
+    "Comment fonctionne un moteur diesel ?",
+    "Quels sont les symptômes de la grippe ?"
+  ]
+}
